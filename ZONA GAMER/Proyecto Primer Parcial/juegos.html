@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Videojuegos | ZONA GAMER</title>
+
+    <!-- ARCHIVOS CSS -->
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+
+  <body>
+    <!-- ENCABEZADO -->
+    <header>
+      <h1 class="titulo">ZONA <span>GAMER</span></h1>
+    </header>
+
+    <!-- MENU DE NAVEGACION -->
+    <div class="nav-bg">
+      <nav class="navegacion-principal contenedor">
+        <a href="index.html">Inicio</a>
+        <a href="juegos.html" aria-current="page">Videojuegos</a>
+        <a href="accesorios.html">Accesorios</a>
+        <a href="index.html#contacto">Contacto</a>
+      </nav>
+    </div>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenedor sombra">
+      <h2>Nuestros videojuegos</h2>
+
+      <p class="descripcion">
+        Explora nuestro catálogo y descubre diferentes experiencias para
+        disfrutar jugando.
+      </p>
+
+      <!-- GALERIA INTERACTIVA -->
+      <section class="galeria-juegos" id="galeria">
+        <h2>Galería de videojuegos</h2>
+
+        <p class="descripcion">
+          Descubre nuestras categorías y encuentra tu próxima aventura.
+        </p>
+
+        <div class="carrusel">
+          <!-- BOTON ANTERIOR -->
+          <button
+            class="control-galeria"
+            id="anterior"
+            type="button"
+            aria-label="Mostrar categoría anterior"
+          >
+            &#10094;
+          </button>
+
+          <!-- TARJETA DE LA GALERIA -->
+          <article class="tarjeta-galeria">
+            <img
+              id="imagenJuego"
+              class="imagen-galeria-juegos"
+              src="images\juegos1.jpg"
+              alt="Juegos de aventura"
+            />
+
+            <div class="informacion-galeria">
+              <h3 id="tituloJuego">Juegos de aventura</h3>
+
+              <p id="descripcionJuego">
+                Explora mundos increíbles y vive nuevas historias.
+              </p>
+            </div>
+          </article>
+
+          <!-- BOTON SIGUIENTE -->
+          <button
+            class="control-galeria"
+            id="siguiente"
+            type="button"
+            aria-label="Mostrar categoría siguiente"
+          >
+            &#10095;
+          </button>
+        </div>
+
+        <!-- CONTADOR DE CATEGORIAS -->
+        <p class="contador-galeria" id="contadorGaleria" aria-live="polite">
+          1 de 3 categorías
+        </p>
+      </section>
+
+      <!-- SECCION FINAL -->
+      <section class="seccion">
+        <h2>Encuentra tu próximo juego favorito</h2>
+
+        <p class="texto-centro">
+          En ZONA GAMER queremos ofrecerte entretenimiento, diversión y nuevas
+          experiencias.
+        </p>
+
+        <a class="boton" href="accesorios.html">Ver accesorios</a>
+      </section>
+    </main>
+
+    <!-- PIE DE PAGINA -->
+    <footer class="footer">
+      <p>
+        Todos los derechos reservados. Mariuxi Mendoza Alcivar y Damian Leon
+        Lainez
+      </p>
+    </footer>
+
+    <!-- ARCHIVO JAVASCRIPT -->
+    <script src="js/script.js" defer></script>
+  </body>
+</html>

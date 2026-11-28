@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>ZONA GAMER</title>
+
+    <link rel="preload" href="css/normalize.css" as="style" />
+    <link rel="stylesheet" href="css/normalize.css" />
+
+    <link rel="preload" href="css/styles.css" as="style" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+
+  <body>
+    <!-- ENCABEZADO -->
+    <header>
+      <h1 class="titulo">ZONA <span>GAMER</span></h1>
+    </header>
+
+    <!-- MENU DE NAVEGACION -->
+    <div class="nav-bg">
+      <nav class="navegacion-principal contenedor">
+        <a href="index.html">Inicio</a>
+        <a href="juegos.html">Videojuegos</a>
+        <a href="accesorios.html">Accesorios</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+
+    <!-- PORTADA PRINCIPAL -->
+    <section class="hero">
+      <div class="contenido-hero">
+        <h2>Bienvenido a ZONA GAMER</h2>
+
+        <p>
+          Descubre el mundo de los videojuegos y encuentra los mejores
+          accesorios para mejorar tu experiencia gamer.
+        </p>
+
+        <a class="boton" href="juegos.html">Explorar videojuegos</a>
+      </div>
+    </section>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenedor sombra">
+      <!-- CATEGORIAS -->
+      <section>
+        <h2>Explora nuestra zona gamer</h2>
+
+        <div class="categorias">
+          <!-- CATEGORIA VIDEOJUEGOS -->
+          <div class="categoria">
+            <h3>Videojuegos</h3>
+
+            <p>
+              Descubre diferentes videojuegos de aventura, acción, deportes y
+              mucho más.
+            </p>
+
+            <a class="boton" href="juegos.html">Ver juegos</a>
+          </div>
+
+          <!-- CATEGORIA ACCESORIOS -->
+          <div class="categoria">
+            <h3>Accesorios</h3>
+
+            <p>
+              Encuentra teclados, audífonos, mouse y otros accesorios para
+              mejorar tu experiencia.
+            </p>
+
+            <a class="boton" href="accesorios.html">Ver accesorios</a>
+          </div>
+
+          <!-- CATEGORIA EXPERIENCIA GAMER -->
+          <div class="categoria">
+            <h3>Experiencia Gamer</h3>
+
+            <p>
+              Conoce productos y recomendaciones para disfrutar al máximo tus
+              partidas.
+            </p>
+
+            <a class="boton" href="#contacto">Conócenos</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRODUCTOS -->
+      <section class="seccion">
+        <h2>Nuestros productos</h2>
+
+        <p class="descripcion">
+          Conoce algunos de los productos que puedes encontrar en nuestra zona
+          gamer.
+        </p>
+
+        <div class="productos">
+          <div class="producto">
+            <img src="images/juegos.jpg" alt="Videojuegos" />
+            <h3>Videojuegos</h3>
+            <p>
+              Disfruta de tus títulos favoritos y descubre nuevas aventuras.
+            </p>
+          </div>
+
+          <div class="producto">
+            <img src="images/telcado1.jpg" alt="Teclado gamer" />
+            <h3>Teclado Gamer</h3>
+            <p>Mejora tu rendimiento con accesorios diseñados para jugar.</p>
+          </div>
+
+          <div class="producto">
+            <img src="images/audifonos1.jpg" alt="Audífonos gamer" />
+            <h3>Audífonos Gamer</h3>
+            <p>Disfruta de un sonido envolvente durante tus partidas.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- FORMULARIO DE CONTACTO -->
+      <section class="seccion contacto" id="contacto">
+        <h2>Contáctanos</h2>
+
+        <p class="descripcion">
+          ¿Tienes alguna consulta? Completa el siguiente formulario.
+        </p>
+
+        <form class="formulario" id="formulario" novalidate>
+          <fieldset>
+            <legend>Envíanos tus datos</legend>
+
+            <label for="nombre">Nombre:</label>
+            <input
+              type="text"
+              id="nombre"
+              name="nombre"
+              placeholder="Escribe tu nombre"
+            />
+
+            <label for="email">Correo electrónico:</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Escribe tu correo"
+            />
+
+            <label for="telefono">Teléfono:</label>
+            <input
+              type="tel"
+              id="telefono"
+              name="telefono"
+              placeholder="Escribe tu teléfono"
+            />
+
+            <label for="mensaje">Mensaje:</label>
+            <textarea
+              id="mensaje"
+              name="mensaje"
+              placeholder="Escribe tu mensaje"
+            ></textarea>
+
+            <input class="boton" type="submit" value="Enviar" />
+
+            <p
+              id="mensajeFormulario"
+              class="mensaje-formulario"
+              aria-live="polite"
+            ></p>
+          </fieldset>
+        </form>
+      </section>
+    </main>
+
+    <!-- PIE DE PAGINA -->
+    <footer class="footer">
+      <p>
+        Todos los derechos reservados. Mariuxi Mendoza Alcivar y Damian Leon
+        Lainez
+      </p>
+    </footer>
+
+    <!-- ARCHIVO JAVASCRIPT -->
+    <script src="js/script.js" defer></script>
+  </body>
+</html>
